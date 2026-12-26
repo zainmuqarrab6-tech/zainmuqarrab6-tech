@@ -17,7 +17,7 @@ The code for these is private because it belongs to live businesses. The sites t
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://portal.thecenturyacademy.com"><img src="assets/portal.png" alt="Home page of The Century Academy Portal"></a>
+<a href="https://portal.thecenturyacademy.com"><img src="assets/portal.jpg" alt="Home page of The Century Academy Portal"></a>
 
 #### [The Century Academy Portal](https://portal.thecenturyacademy.com)
 
@@ -28,7 +28,7 @@ Attendance, exams, fees, staff leave and role-based access for staff and student
 </td>
 <td width="50%" valign="top">
 
-<a href="https://waseemcollection.com"><img src="assets/waseem.png" alt="Home page of Waseem Collection"></a>
+<a href="https://waseemcollection.com"><img src="assets/waseem.jpg" alt="Home page of Waseem Collection"></a>
 
 #### [Waseem Collection](https://waseemcollection.com)
 
@@ -41,7 +41,7 @@ Shopify clothing store with a custom theme: cart drawer, quick shop, wishlist an
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://thecenturyacademy.com"><img src="assets/tca.png" alt="Home page of The Century Academy"></a>
+<a href="https://thecenturyacademy.com"><img src="assets/tca.jpg" alt="Home page of The Century Academy"></a>
 
 #### [The Century Academy](https://thecenturyacademy.com)
 
@@ -52,7 +52,7 @@ Academy website with courses, admissions, team and contact pages.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://agrovisions.com"><img src="assets/agro.png" alt="Home page of AgroVisions"></a>
+<a href="https://agrovisions.com"><img src="assets/agro.jpg" alt="Home page of AgroVisions"></a>
 
 #### [AgroVisions](https://agrovisions.com)
 
@@ -65,7 +65,7 @@ Company website for an animal nutrition business, with products, careers and con
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://chfpk.com"><img src="assets/chf.png" alt="Home page of Community Help Foundation Pakistan"></a>
+<a href="https://chfpk.com"><img src="assets/chf.jpg" alt="Home page of Community Help Foundation Pakistan"></a>
 
 #### [Community Help Foundation Pakistan](https://chfpk.com)
 
@@ -76,7 +76,7 @@ Website for a volunteer-run nonprofit in Taxila and Rawalpindi, with a donation 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://gallery.habibiartsncrafts.com"><img src="assets/habibi.png" alt="Home page of Habibi Arts N Crafts"></a>
+<a href="https://gallery.habibiartsncrafts.com"><img src="assets/habibi.jpg" alt="Home page of Habibi Arts N Crafts"></a>
 
 #### [Habibi Arts N Crafts](https://gallery.habibiartsncrafts.com)
 

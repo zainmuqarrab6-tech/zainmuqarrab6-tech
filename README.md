@@ -2,6 +2,9 @@
 
 I build web applications for schools, online stores and organisations: management portals, e-commerce backends, storefronts and Shopify themes.
 
+<a href="https://www.linkedin.com/in/zain-muqarrab-143151222/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+<a href="https://wa.me/923138272600"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-128C4A?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+
 ### Tech I work with
 
 **Frontend**<br>
@@ -121,3 +124,7 @@ Two custom Online Store 2.0 themes with cart drawers, quick shop and wishlist fe
 </td>
 </tr>
 </table>
+
+### Contact
+
+To discuss a project, message me on [WhatsApp (+92 313 8272600)](https://wa.me/923138272600) or [LinkedIn](https://www.linkedin.com/in/zain-muqarrab-143151222/).

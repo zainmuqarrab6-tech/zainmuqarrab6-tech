@@ -14,10 +14,10 @@
 
 ### Public projects
 
-| Project | What it does | Stack |
-|:--|:--|:--|
-| [**Frappe E-commerce App**](https://github.com/zainmuqarrab6-tech/Frappe-ECOM-App) | Headless store backend: catalogue, cart, orders, returns, finance reports, and a separate site for each store | Python, Frappe, MariaDB |
-| [**OxiGen Website**](https://github.com/zainmuqarrab6-tech/OXIGEN-Website) | Storefront connected to ERPNext, with an order queue that waits when the ERP is offline | React, TypeScript, Express |
+- **[Automatic Test Maker](https://github.com/zainmuqarrab6-tech/Automatic-Test-Maker-TCA):** exam paper builder for teachers, with AI question extraction from textbooks, a reviewed question bank, and board-pattern papers in English and Urdu that export to PDF and Word. *React, Python, FastAPI, MySQL, Google Gemini.*
+- **[Table Tandoor](https://github.com/zainmuqarrab6-tech/table-tandoor):** restaurant ordering by table QR code, with a customer menu, reception and kitchen screens, order alerts, bill printing and an admin panel for the menu, staff and sales. *TypeScript, React, TanStack Start, MySQL.*
+- **[Frappe E-commerce App](https://github.com/zainmuqarrab6-tech/Frappe-ECOM-App):** headless store backend with catalogue, cart, orders, returns, finance reports and a separate site for each store. *Python, Frappe, MariaDB.*
+- **[OxiGen Website](https://github.com/zainmuqarrab6-tech/OXIGEN-Website):** online store connected to ERPNext, with a customer dashboard and an order queue that waits when the ERP is offline. *TypeScript, React, Express.*
 
 ### Private work
 

@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Zain Muqarrab, full-stack web developer">
+<img src="assets/header.svg" width="100%" alt="Zain Muqarrab, full-stack developer. A browser window cycles through six websites I built.">
 
 I build web applications for schools, online stores and organisations: management portals, e-commerce backends, storefronts and Shopify themes.
 
@@ -7,28 +7,7 @@ I build web applications for schools, online stores and organisations: managemen
 
 ### Tech I work with
 
-**Frontend**<br>
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-<img alt="Angular" src="https://img.shields.io/badge/Angular-B52E31?style=flat-square&logo=angular&logoColor=white">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white">
-<img alt="TanStack" src="https://img.shields.io/badge/TanStack-0F766E?style=flat-square">
-<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=flat-square&logo=tailwindcss&logoColor=white">
-<img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
-
-**Backend and data**<br>
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-3C873A?style=flat-square&logo=nodedotjs&logoColor=white">
-<img alt="Express" src="https://img.shields.io/badge/Express-303030?style=flat-square&logo=express&logoColor=white">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-047857?style=flat-square&logo=fastapi&logoColor=white">
-<img alt="Frappe" src="https://img.shields.io/badge/Frappe-0B6BCB?style=flat-square&logo=frappe&logoColor=white">
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-336791?style=flat-square&logo=mysql&logoColor=white">
-
-**E-commerce, testing and delivery**<br>
-<img alt="Shopify Liquid" src="https://img.shields.io/badge/Shopify%20Liquid-4F7A28?style=flat-square&logo=shopify&logoColor=white">
-<img alt="ERPNext" src="https://img.shields.io/badge/ERPNext-0B6BCB?style=flat-square&logo=erpnext&logoColor=white">
-<img alt="Vitest" src="https://img.shields.io/badge/Vitest-4D7C0F?style=flat-square&logo=vitest&logoColor=white">
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2563EB?style=flat-square&logo=githubactions&logoColor=white">
+<img src="assets/tech.svg" width="100%" alt="React, TypeScript, Angular, Next.js, TanStack, Tailwind CSS, Vite, Vitest, Node.js, Express, Python, FastAPI, Frappe, ERPNext, MySQL, Shopify Liquid, GitHub Actions">
 
 ### Live client projects
 
@@ -124,6 +103,8 @@ Gallery website for a fine art and calligraphy studio, with artworks, projects a
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/zainmuqarrab6-tech/Automatic-Test-Maker-TCA"><img src="assets/flow-test-maker.svg" width="100%" alt="Textbook to question bank to exam paper"></a>
+
 #### [Automatic Test Maker](https://github.com/zainmuqarrab6-tech/Automatic-Test-Maker-TCA)
 
 Exam paper builder for teachers. AI extracts questions from textbooks into a reviewed question bank, then builds board-pattern papers in English and Urdu, with PDF and Word export.
@@ -132,6 +113,8 @@ Exam paper builder for teachers. AI extracts questions from textbooks into a rev
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/zainmuqarrab6-tech/table-tandoor"><img src="assets/flow-tandoor.svg" width="100%" alt="Table QR code to reception to kitchen"></a>
 
 #### [Table Tandoor](https://github.com/zainmuqarrab6-tech/table-tandoor)
 
@@ -144,6 +127,8 @@ Restaurant ordering by table QR code. Customer menu, reception and kitchen scree
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/zainmuqarrab6-tech/Frappe-ECOM-App"><img src="assets/flow-frappe.svg" width="100%" alt="Storefront to API to store sites"></a>
+
 #### [Frappe E-commerce App](https://github.com/zainmuqarrab6-tech/Frappe-ECOM-App)
 
 Headless store backend with catalogue, cart, orders, returns, finance reports and a separate site for each store.
@@ -152,6 +137,8 @@ Headless store backend with catalogue, cart, orders, returns, finance reports an
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/zainmuqarrab6-tech/OXIGEN-Website"><img src="assets/flow-oxigen.svg" width="100%" alt="Storefront to order queue to ERPNext"></a>
 
 #### [OxiGen Website](https://github.com/zainmuqarrab6-tech/OXIGEN-Website)
 
